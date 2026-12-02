@@ -40,7 +40,7 @@ class CommentController extends Controller
     {
         require_login();
         $cm = $this->ownedOr404($id);
-        $this->render('comment/edit', [
+        $this->render('admin/comment_edit', [
             'title'   => 'Editar comentário',
             'comment' => $cm,
             'error'   => null,

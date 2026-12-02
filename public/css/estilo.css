@@ -192,3 +192,112 @@ button { background: none ; border: none; color:#fff; margin-top: 1rem; padding:
 .blocoCont:hover{
     transform:translateY(-10px);
 }
+
+/* Acessibilidade */
+html {
+    font-size: 16px;
+}
+
+body {
+    color: #222222;
+}
+
+/* Controles de fonte */
+.acessibilidade {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 20px;
+}
+
+.acessibilidade button {
+    background: #1f3864;
+    color: #ffffff;
+    border: 1px solid #1f3864;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.acessibilidade button:hover {
+    background: #4776c7;
+}
+
+/* Destaque ao navegar pelo teclado */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #ffbf00;
+    outline-offset: 3px;
+}
+
+/* Contraste */
+.erro {
+    color: #a00000;
+}
+/* CONTROLES DE ACESSIBILIDADE */
+.acessibilidade {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.acessibilidade button {
+    background: #1f3864;
+    color: #fff;
+    border: 1px solid #1f3864;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+    margin: 0;
+}
+
+.acessibilidade button:hover {
+    background: #4776c7;
+}
+
+/* MODO DE ALTO CONTRASTE */
+body.alto-contraste {
+    background: #000 !important;
+    color: #fff !important;
+}
+
+body.alto-contraste *:not(img) {
+    background-color: #000 !important;
+    color: #fff !important;
+    border-color: #fff !important;
+}
+
+body.alto-contraste a {
+    color: #ffff00 !important;
+    text-decoration: underline;
+}
+
+body.alto-contraste button {
+    background: #ffff00 !important;
+    color: #000 !important;
+    border: 2px solid #ffff00 !important;
+}
+
+body.alto-contraste input,
+body.alto-contraste textarea,
+body.alto-contraste select {
+    background: #000 !important;
+    color: #fff !important;
+    border: 2px solid #fff !important;
+}
+
+body.alto-contraste img {
+    border: 1px solid #fff;
+}
+
+body.alto-contraste .acessibilidade button {
+    background: #ffff00 !important;
+    color: #000 !important;
+}

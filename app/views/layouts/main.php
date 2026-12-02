@@ -33,6 +33,17 @@
     </header>
 
     <main>
+        <div class="acessibilidade">
+            <span>Acessibilidade:</span>
+
+            <button type="button" id="diminuirFonte" aria-label="Diminuir fonte">
+                A-
+            </button>
+
+            <button type="button" id="fonteNormal" aria-label="Fonte normal"> A </button>
+            <button type="button" id="aumentarFonte" aria-label="Aumentar fonte"> A+ </button>
+            <button type="button" id="altoContraste"aria-pressed="false"> Alto contraste </button>
+        </div>
         <?php if ($msg = flash()): ?><p class="aviso"><?= e($msg) ?></p><?php endif; ?>
         <?= $content ?>
     </main>
