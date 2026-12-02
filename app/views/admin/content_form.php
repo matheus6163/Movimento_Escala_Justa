@@ -1,8 +1,9 @@
-<h1><?= e($title) ?></h1>
-<a href="<?= e(url('admin/contents')) ?>">Voltar</a>
-
-<form class="cadastro" method="post" enctype="multipart/form-data"
-      action="<?= e(url($action)) ?>">
+<div class="titulo">
+    <h1><?= e($title) ?></h1>
+    <a href="<?= e(url('admin/contents')) ?>">Voltar</a>
+</div>
+<form class="cadastroCont" method="post" enctype="multipart/form-data"
+        action="<?= e(url($action)) ?>">
     <input type="hidden" name="csrf" value="<?= e($csrf) ?>">
 
     <label>Título
@@ -37,3 +38,4 @@
 
     <button type="submit">Salvar</button>
 </form>
+

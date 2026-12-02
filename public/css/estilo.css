@@ -1,5 +1,6 @@
 * { box-sizing: border-box; }
 
+
 body, .body {
   font-family: Arial, sans-serif;
   margin: 0;
@@ -15,13 +16,15 @@ main {
   padding: 20px;
 }
 main:has(.cadastro),
-main:has(.perfil) {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
-  padding-top: 60px;
+main:has(.perfil),
+main:has(.cadastroCont) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 60px;
 }
+
 main h1 {
   width: 400px;
 }
@@ -35,7 +38,7 @@ main h1 {
 .topo a { color: #fff; margin-right: 1rem; text-decoration: none; }
 label { display: block; margin-top: 1rem; }
 input { width: 100%; padding: 0.5rem; }
-button { margin-top: 1rem; padding: 0.5rem 1.25rem; }
+button { background: none ; border: none; color:#fff; margin-top: 1rem; padding:none; }
 
 .erro { color: #b00020; margin: 0.25rem 0 0; }
 .lista li { margin: 0.5rem 0; }
@@ -62,6 +65,28 @@ button { margin-top: 1rem; padding: 0.5rem 1.25rem; }
 .acoes { white-space: nowrap; }
 .acoes-form { display: flex; gap: 0.5rem; align-items: center; margin-top: 1rem; }
 
+.titulo{
+    display: inline-flex;
+    flex-direction: row;
+}
+.titulo a{
+    text-decoration: none;
+    font-size:20px;
+    color: #fff
+}
+.cadastroCont{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;   
+    align-items: center;
+    background:#ffffff;
+    border-radius: 10px;
+    width: 500px;
+    min-height: 700px;
+    max-height: 1000px;
+    padding: 30px 20px;
+}
+
 .cadastro{
     display: flex;
     flex-direction: column;
@@ -73,7 +98,7 @@ button { margin-top: 1rem; padding: 0.5rem 1.25rem; }
     height: 470px;
     padding: 30px 20px;
 }
-.cadastro button{
+.cadastro button, .cadastroCont button{
     background: #4776c7;
     color: #fff;
     border: none;
@@ -82,11 +107,11 @@ button { margin-top: 1rem; padding: 0.5rem 1.25rem; }
     width: 300px;
     margin: 20px ;
 }
-.cadastro button:hover{
+.cadastro button:hover, .cadastroCont button:hover{
     background: #1f3864;
     color: #fff;
 }
-.cadastro input{
+.cadastro input , .cadastroCont input{
     width: 300px;
     height: 45px;
     padding: 0.5rem;
@@ -94,7 +119,7 @@ button { margin-top: 1rem; padding: 0.5rem 1.25rem; }
     border-radius: 10px;
     border: 1px solid #000000;
 }
-.cadastro label{
+.cadastro label, .cadastroCont label{
     color: #141313;
     font-size: 1.2rem;
     display: flex;
@@ -102,7 +127,7 @@ button { margin-top: 1rem; padding: 0.5rem 1.25rem; }
     justify-content: center;
     border:none;
 }
-.cadastro h2{
+.cadastro h2, .cadastroCont h2{
     color: #000000;
     font-size: 1.5rem;
     margin: 20px;
@@ -111,7 +136,7 @@ button { margin-top: 1rem; padding: 0.5rem 1.25rem; }
     margin-top:0px;
     font-size: 32px;
 }
-.cadastro p{
+.cadastro p, .cadastroCont p{
     color: #141313;
     font-size: 1.2rem;
     padding-top: 10px;
@@ -133,4 +158,37 @@ button { margin-top: 1rem; padding: 0.5rem 1.25rem; }
     font-size: 60px;
     font-family: monospace;
     color: #ffffff;
+}
+
+.listaCont {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(220px, 1fr));
+    gap: 25px;
+    align-items: start;
+    width: 100%;
+    padding: 0 20px;
+}
+
+.blocoCont {
+    background-color: #fff;
+    padding: 25px;
+    min-height: 360px;
+    border-radius: 20px;
+    width: 100%;
+    transition: 0.s ease;
+}
+
+.blocoCont img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.blocoCont figure {
+    margin: 0 0 15px 0;
+}
+
+.blocoCont:hover{
+    transform:translateY(-10px);
 }
