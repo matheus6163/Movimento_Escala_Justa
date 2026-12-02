@@ -1,20 +1,25 @@
-* { box-sizing: border-box; }
-
-
-body, .body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  color: #222;
-  background-color: #7A9CC6 !important;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+* {
+    box-sizing: border-box;
 }
+
+
+body,
+.body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #222;
+    background-color: #7A9CC6 !important;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
 main {
-  flex: 1;
-  width: 100%;
-  padding: 20px;
+    flex: 1;
+    width: 100%;
+    padding: 20px;
 }
+
 main:has(.cadastro),
 main:has(.perfil),
 main:has(.cadastroCont) {
@@ -26,27 +31,62 @@ main:has(.cadastroCont) {
 }
 
 main h1 {
-  width: 400px;
+    width: 400px;
 }
+
 .topo {
     display: flex;
     align-items: center;
     gap: 1rem;
     padding: 0.75rem 1.5rem;
-    background: #1f3864;
+    background: #0d2547;
 }
-.topo a { color: #fff; margin-right: 1rem; text-decoration: none; }
-label { display: block; margin-top: 1rem; }
-input { width: 100%; padding: 0.5rem; }
-button { background: none ; border: none; color:#fff; margin-top: 1rem; padding:none; }
 
-.erro { color: #b00020; margin: 0.25rem 0 0; }
-.lista li { margin: 0.5rem 0; }
-.cabecalho-pagina { 
-    display: flex; 
-    justify-content: space-between; 
-    align-items:center; 
+.topo a {
+    color: #fff;
+    margin-right: 1rem;
+    text-decoration: none;
 }
+
+.topo img {
+    width: 150px;
+    height: auto;
+    margin-right: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+}
+
+input {
+    width: 100%;
+    padding: 0.5rem;
+}
+
+button {
+    background: none;
+    border: none;
+    color: #fff;
+    margin-top: 1rem;
+    padding: none;
+}
+
+.erro {
+    color: #b00020;
+    margin: 0.25rem 0 0;
+}
+
+.lista li {
+    margin: 0.5rem 0;
+}
+
+.cabecalho-pagina {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
 .btn {
     display: inline-block;
     padding: 0.4rem 0.9rem;
@@ -56,30 +96,60 @@ button { background: none ; border: none; color:#fff; margin-top: 1rem; padding:
     border-radius: 4px;
     font-size: 0.9rem;
 }
-.btn-sec { background: #6b7280; }
-.btn:hover { opacity: 0.85; }
 
-.tabela { width: 100%; border-collapse: collapse; background: #fff; }
-.tabela th, .tabela td { padding: 0.6rem; text-align: left; border-bottom: 1pxsolid #ddd; }
-.tabela th { background: #e8ecf4; }
-.acoes { white-space: nowrap; }
-.acoes-form { display: flex; gap: 0.5rem; align-items: center; margin-top: 1rem; }
+.btn-sec {
+    background: #6b7280;
+}
 
-.titulo{
+.btn:hover {
+    opacity: 0.85;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+.tabela th,
+.tabela td {
+    padding: 0.6rem;
+    text-align: left;
+    border-bottom: 1pxsolid #ddd;
+}
+
+.tabela th {
+    background: #e8ecf4;
+}
+
+.acoes {
+    white-space: nowrap;
+}
+
+.acoes-form {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.titulo {
     display: inline-flex;
     flex-direction: row;
 }
-.titulo a{
+
+.titulo a {
     text-decoration: none;
-    font-size:20px;
+    font-size: 20px;
     color: #fff
 }
-.cadastroCont{
+
+.cadastroCont {
     display: flex;
     flex-direction: column;
-    justify-content:center;   
+    justify-content: center;
     align-items: center;
-    background:#ffffff;
+    background: #ffffff;
     border-radius: 10px;
     width: 500px;
     min-height: 700px;
@@ -87,31 +157,37 @@ button { background: none ; border: none; color:#fff; margin-top: 1rem; padding:
     padding: 30px 20px;
 }
 
-.cadastro{
+.cadastro {
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;   
+    justify-content: flex-start;
     align-items: center;
-    background:#ffffff;
+    background: #ffffff;
     border-radius: 10px;
     width: 400px;
-    height: 470px;
+    height: 490px;
     padding: 30px 20px;
 }
-.cadastro button, .cadastroCont button{
+
+.cadastro button,
+.cadastroCont button {
     background: #4776c7;
     color: #fff;
     border: none;
     padding: 0.5rem 1.25rem;
     border-radius: 10px;
     width: 300px;
-    margin: 20px ;
+    margin: 20px;
 }
-.cadastro button:hover, .cadastroCont button:hover{
+
+.cadastro button:hover,
+.cadastroCont button:hover {
     background: #1f3864;
     color: #fff;
 }
-.cadastro input , .cadastroCont input{
+
+.cadastro input,
+.cadastroCont input {
     width: 300px;
     height: 45px;
     padding: 0.5rem;
@@ -119,24 +195,30 @@ button { background: none ; border: none; color:#fff; margin-top: 1rem; padding:
     border-radius: 10px;
     border: 1px solid #000000;
 }
-.cadastro label, .cadastroCont label{
+
+.cadastro label,
+.cadastroCont label {
     color: #141313;
     font-size: 1.2rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    border:none;
+    border: none;
 }
-.cadastro h2, .cadastroCont h2{
+
+.cadastro h2,
+.cadastroCont h2 {
     color: #000000;
     font-size: 1.5rem;
     margin: 20px;
-    font-family:monospace;
+    font-family: monospace;
     margin-bottom: 0;
-    margin-top:0px;
+    margin-top: 0px;
     font-size: 32px;
 }
-.cadastro p, .cadastroCont p{
+
+.cadastro p,
+.cadastroCont p {
     color: #141313;
     font-size: 1.2rem;
     padding-top: 10px;
@@ -154,7 +236,8 @@ button { background: none ; border: none; color:#fff; margin-top: 1rem; padding:
     background: transparent;
     width: 100%;
 }
-.titulo-perfil{
+
+.titulo-perfil {
     font-size: 60px;
     font-family: monospace;
     color: #ffffff;
@@ -175,7 +258,7 @@ button { background: none ; border: none; color:#fff; margin-top: 1rem; padding:
     min-height: 360px;
     border-radius: 20px;
     width: 100%;
-    transition: 0.s ease;
+    transition: 0.5s ease;
 }
 
 .blocoCont img {
@@ -189,8 +272,8 @@ button { background: none ; border: none; color:#fff; margin-top: 1rem; padding:
     margin: 0 0 15px 0;
 }
 
-.blocoCont:hover{
-    transform:translateY(-10px);
+.blocoCont:hover {
+    transform: translateY(-10px);
 }
 
 /* Acessibilidade */
@@ -238,6 +321,7 @@ textarea:focus-visible {
 .erro {
     color: #a00000;
 }
+
 /* CONTROLES DE ACESSIBILIDADE */
 .acessibilidade {
     display: flex;
@@ -300,4 +384,141 @@ body.alto-contraste img {
 body.alto-contraste .acessibilidade button {
     background: #ffff00 !important;
     color: #000 !important;
+}
+
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    width: 80%;
+    margin: 0px auto;
+}
+
+.conteudo a {
+    text-decoration: none;
+}
+
+.conteudo img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.comentarios {
+    width: 100%;
+    margin-top: 30px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+.comentarios h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #0d2547;
+}
+
+.form-comentario textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    resize: vertical;
+    font-family: Arial;
+}
+
+.form-comentario button {
+    margin-top: 10px;
+}
+
+.form-comentario small {
+    display: block;
+    margin-top: 8px;
+    color: #666;
+}
+
+.comentario {
+    background: #f4f6fa;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.comentario strong {
+    color: #0d2547;
+}
+
+.comentario small {
+    color: #777;
+    margin-left: 10px;
+}
+
+.comentario p {
+    margin-bottom: 0;
+    margin-top: 10px;
+}
+
+footer {
+    background-color: #0d2547;
+    padding: 15px 30px;
+}
+
+.rodape {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: auto auto;
+    align-items: center;
+    justify-items: center;
+    gap: 10px;
+}
+
+.direitos {
+    grid-column: 1 / 4;
+    text-align: center;
+}
+
+.direitos p {
+    color: #fff;
+    margin: 0;
+}
+
+footer div img {
+    width: 200px;
+}
+
+footer div p {
+    color: #fff;
+    margin: 0;
+    text-align: center;
+}
+
+.redessociais {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.redessociais a {
+    color: #064bc2;
+    font-size: 25px;
+    text-decoration: none;
+    transition: 0.5s ease;
+}
+
+.redessociais a :hover{
+    color: #fff;
+}
+
+.rodape hr {
+    grid-column: 1 / 4;
+    width: 100%;
+    border: none;
+    height: 1px;
+    background-color: #fff;
+    margin: 0;
+    margin-bottom: 5px
 }

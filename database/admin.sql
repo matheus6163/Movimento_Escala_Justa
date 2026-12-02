@@ -31,7 +31,7 @@ CREATE TABLE ratings (
   id INT AUTO_INCREMENT PRIMARY KEY,
   user_id INT NOT NULL,
   content_id INT NOT NULL,
-  value TINYINT NOT NULL,            -- 1 = curtir, -1 = descurtir
+  value TINYINT NOT NULL,
   created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   UNIQUE KEY uq_user_content (user_id, content_id),
   FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
