@@ -4,17 +4,17 @@
 </div>
 
 <h2>Totais por conteúdo</h2>
-<table class="tabela">
+<div class="tabela-wrap"><table class="tabela">
     <thead><tr><th>Conteúdo</th><th>Curtidas</th><th>Descurtidas</th></tr></thead>
     <tbody>
     <?php foreach ($totals as $t): ?>
         <tr><td><?= e($t['title']) ?></td><td><?= (int) $t['likes'] ?></td><td><?= (int) $t['dislikes'] ?></td></tr>
     <?php endforeach; ?>
     </tbody>
-</table>
+</table></div>
 
 <h2>Quem avaliou</h2>
-<table class="tabela">
+<div class="tabela-wrap"><table class="tabela">
     <thead><tr><th>Usuário</th><th>Conteúdo</th><th>Avaliação</th><th>Data</th></tr></thead>
     <tbody>
     <?php foreach ($details as $d): ?>
@@ -27,4 +27,4 @@
     <?php endforeach; ?>
     <?php if (!$details): ?><tr><td colspan="4">Nenhuma avaliação ainda.</td></tr><?php endif; ?>
     </tbody>
-</table>
+</table></div>

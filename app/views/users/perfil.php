@@ -58,5 +58,5 @@
         </label>
         <button type="submit">Excluir minha conta</button>
     </form>
+    <?php endif; ?>
 </div>
-<?php endif; ?>

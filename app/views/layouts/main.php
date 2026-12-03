@@ -44,8 +44,6 @@
         <?= $content ?>
     </main>
 
-    <script src="<?= e(asset('js/app.js')) ?>" defer></script>
-</body>
 <footer>
     <div class="rodape">
         <div>
@@ -65,5 +63,7 @@
         </div>
     </div>
 </footer>
+    <script src="<?= e(asset('js/app.js')) ?>" defer></script>
+</body>
 </html>
 

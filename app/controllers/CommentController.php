@@ -57,7 +57,7 @@ class CommentController extends Controller
 
         if ($body === '' || mb_strlen($body) > self::MAX) {
             http_response_code(422);
-            $this->render('comment/edit', [
+            $this->render('admin/comment_edit', [
                 'title'   => 'Editar comentário',
                 'comment' => ['body' => $body] + $cm,
                 'error'   => 'O comentário deve ter entre 1 e 1000 caracteres.',

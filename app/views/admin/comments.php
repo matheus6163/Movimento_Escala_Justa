@@ -9,7 +9,7 @@
     <a href="<?= e(url('admin/comments?status=approved')) ?>">Aprovados</a>
 </p>
 
-<table class="tabela">
+<div class="tabela-wrap"><table class="tabela">
     <thead>
         <tr><th>Usuário</th><th>Conteúdo</th><th>Comentário</th><th>Situação</th><th>Ações</th></tr>
     </thead>
@@ -40,4 +40,4 @@
     <?php endforeach; ?>
     <?php if (!$comments): ?><tr><td colspan="5">Nenhum comentário.</td></tr><?php endif; ?>
     </tbody>
-</table>
+</table></div>

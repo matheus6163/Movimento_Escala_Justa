@@ -4,7 +4,7 @@
     <a class="btn" href="<?= e(url('user/create')) ?>">+ Novo usuário</a>
 </div>
 
-<table class="tabela">
+<div class="tabela-wrap"><table class="tabela">
     <thead>
         <tr>
             <th>Nome completo</th>
@@ -33,5 +33,5 @@
         <?php endforeach; ?>
         <?php if (!$users): ?><tr><td colspan="4">Nenhum usuário.</td></tr><?php endif; ?>
     </tbody>
-</table>
+</table></div>
 

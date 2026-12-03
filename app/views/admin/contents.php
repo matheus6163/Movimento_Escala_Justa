@@ -4,7 +4,7 @@
     <a class="btn" href="<?= e(url('admin/contentCreate')) ?>">+ Novo conteúdo</a>
 </div>
 
-<table class="tabela">
+<div class="tabela-wrap"><table class="tabela">
     <thead>
         <tr><th>Título</th><th>Situação</th><th>Criado em</th><th>Ações</th></tr>
     </thead>
@@ -27,4 +27,4 @@
     <?php endforeach; ?>
     <?php if (!$contents): ?><tr><td colspan="4">Nenhum conteúdo ainda.</td></tr><?php endif; ?>
     </tbody>
-</table>
+</table></div>
