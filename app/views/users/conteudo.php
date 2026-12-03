@@ -21,8 +21,22 @@
             </figure>
         <?php endif; ?>
 
-        <section class="mb-5">
-            <p class="fs-5 mb-4"><?= nl2br(e($item['body'] ?? '')) ?></p>
+        <section class="texto-artigo">
+            <?php
+            $paragrafos = preg_split('/\R\s*\R/', trim($item['body'] ?? ''));
+
+            foreach ($paragrafos as $paragrafo):
+                $paragrafo = trim($paragrafo);
+
+                if ($paragrafo === '') continue;
+
+                if (str_starts_with($paragrafo, '## ')):
+            ?>
+                    <h2><?= e(substr($paragrafo, 3)) ?></h2>
+                <?php else: ?>
+                    <p><?= nl2br(e($paragrafo)) ?></p>
+                <?php endif; ?>
+            <?php endforeach; ?>
         </section>
     </article>
     <?php if ($isPublished): ?>
@@ -72,15 +86,15 @@
                     <p><?= nl2br(e($cm['body'])) ?></p>
                     <?php if ((int) $cm['user_id'] === $userId): ?>
                         <div class="comentario-acoes">
-                        <?php if ($cm['status'] === 'pending'): ?>
-                            <small>(aguardando aprovação)</small>
-                        <?php endif; ?>
-                        <a class="btn btn-sec" href="<?= e(url('comment/edit/' . (int) $cm['id'])) ?>">Editar</a>
-                        <form method="post" action="<?= e(url('comment/destroy/' . (int) $cm['id'])) ?>"
-                            onsubmit="return confirm('Excluir este comentário?')">
-                            <input type="hidden" name="csrf" value="<?= e($csrf) ?>">
-                            <button type="submit" class="btn btn-sec">Excluir</button>
-                        </form>
+                            <?php if ($cm['status'] === 'pending'): ?>
+                                <small>(aguardando aprovação)</small>
+                            <?php endif; ?>
+                            <a class="btn btn-sec" href="<?= e(url('comment/edit/' . (int) $cm['id'])) ?>">Editar</a>
+                            <form method="post" action="<?= e(url('comment/destroy/' . (int) $cm['id'])) ?>"
+                                onsubmit="return confirm('Excluir este comentário?')">
+                                <input type="hidden" name="csrf" value="<?= e($csrf) ?>">
+                                <button type="submit" class="btn btn-sec">Excluir</button>
+                            </form>
                         </div>
                     <?php endif; ?>
                 </div>
